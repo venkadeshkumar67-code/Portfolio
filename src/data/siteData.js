@@ -13,12 +13,12 @@ export const profile = {
   email: 'venkateshk16@gmail.com',
   phone: '+91 63795 80848',
   phoneHref: 'tel:+916379580848',
-  resume: './Venkatesh_Kumar_Resume.pdf',
+  resume: '/Venkatesh_Kumar_Resume.pdf',
   availability: 'Open to entry-level software developer roles',
   summary:
-    'Motivated BCA graduate with hands-on experience in web development. Proven ability to design, build, and maintain a live production website supporting students, faculty, and administrative workflows. Solid foundation in Java, Python, and object-oriented programming, with strong problem-solving skills and a fast learning curve.',
+    'Motivated BCA graduate with hands-on experience in web development. Proven ability to design, build, and maintain a live production website supporting students, faculty, and administrative workflows. Solid foundation in Python and object-oriented programming, with strong problem-solving skills and a fast learning curve. Seeking an entry-level Software Developer role to contribute technical skills to a growing engineering team.',
   lede:
-    'Motivated BCA graduate with hands-on web development experience. I build and maintain production websites, with a strong foundation in Java, Python, and object-oriented programming.',
+    'Motivated BCA graduate with hands-on web development experience. I build and maintain production websites, with a strong foundation in Python and object-oriented programming.',
   roles: ['Full Stack Developer', 'React Developer', 'Python Developer', 'Web Developer'],
 };
 
@@ -65,22 +65,22 @@ export const skillGroups = [
   {
     title: 'Languages',
     color: '#f0a85a',
-    items: ['Java', 'Python', 'C', 'C++ fundamentals'],
+    items: ['Python'],
   },
   {
     title: 'Web development',
     color: '#5aa8f0',
-    items: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'Node.js', 'PHP'],
-  },
-  {
-    title: 'Databases',
-    color: '#3ee6b0',
-    items: ['MySQL', 'PostgreSQL'],
+    items: ['React', 'JavaScript', 'MySQL', 'HTML/CSS', 'Tailwind CSS'],
   },
   {
     title: 'Tools & platforms',
     color: '#b58cf0',
-    items: ['MS Office', 'Git', 'GitHub', 'Vite', 'Sanity CMS'],
+    items: ['MS Office', 'Git/GitHub', 'Vite'],
+  },
+  {
+    title: 'Core competencies',
+    color: '#3ee6b0',
+    items: ['Problem Solving', 'Adaptability', 'Quick Learning'],
   },
 ];
 
@@ -90,18 +90,18 @@ export const projects = [
   {
     id: 'fexkode',
     title: 'Fexkode',
-    role: 'Full Stack Web Application',
+    role: 'Frontend Web Application',
     period: '2026',
     status: { label: 'Live', variant: 'live' },
     description:
-      'A responsive technology services website focused on cloud infrastructure, helping businesses modernize, secure and scale with cloud and DevOps solutions.',
+      'A responsive technology services website featuring cloud solutions, DevOps, industries, case studies and blog sections.',
     features: [
-      'Built sections for cloud solutions, DevOps, industries, case studies and the blog.',
-      'Implemented protected admin routes for creating, editing and managing articles.',
-      'Integrated Sanity CMS for content management and EmailJS for contact forms.',
-      'Configured SEO, sitemap, robots.txt and Google Analytics.',
+      'Developed a responsive technology services website focused on cloud solutions and DevOps.',
+      'Built client-side routing and interactive user interfaces using React Router and Tailwind CSS.',
+      'Integrated EmailJS for seamless contact form functionality.',
+      'Implemented SEO configuration, sitemap, robots.txt and Google Analytics integration.',
     ],
-    tech: ['React 19', 'Vite', 'Tailwind CSS', 'React Router', 'Express.js', 'JWT', 'Sanity CMS'],
+    tech: ['React 19', 'Vite', 'Tailwind CSS', 'React Router', 'EmailJS'],
     links: [
       {
         label: 'Visit live site',
@@ -118,12 +118,12 @@ export const projects = [
     period: '2023 — Present',
     status: { label: 'Live', variant: 'live' },
     description:
-      'A responsive public website for Government Arts and Science College, Kanyakumari — serving students, faculty and visitors with departmental activities, admission rank lists, exam updates and committee information.',
+      'A responsive public college website serving students, faculty and visitors with departmental activities, admission rank lists, exam updates and committee information.',
     features: [
-      'Designed and maintain the site end to end, from layout to deployment.',
-      'Built a PHP–MySQL backend handling departmental content, admission rank lists, exam updates and committee data.',
+      'Designed and maintained a responsive public website for students, faculty and visitors.',
+      'Built a PHP-MySQL backend managing departmental activities, admission rank lists, exam updates and committee information.',
       'Streamlined real-time publishing of academic events, seminars and resources.',
-      'Optimised load times and SEO to hold up through peak admission traffic.',
+      'Optimised load times and SEO during peak admission periods.',
     ],
     tech: ['PHP', 'MySQL', 'HTML/CSS', 'SEO', 'Responsive'],
     links: [
@@ -137,7 +137,7 @@ export const certifications = [
   {
     year: '2026',
     name: 'Python Full Stack',
-    issuer: 'In progress',
+    issuer: 'In Progress',
   },
   {
     year: '2024',
@@ -146,18 +146,18 @@ export const certifications = [
   },
   {
     year: '2024',
-    name: 'Oracle Application Development',
+    name: 'Oracle App Dev',
     issuer: 'ADROIT Training',
   },
   {
     year: '2025',
-    name: 'Python Coding Foundations',
+    name: 'Python Foundations',
     issuer: 'Infosys Springboard',
   },
   {
     year: '2026',
-    name: 'Project-Based Learning — TANII Hackathon 2025–2026',
-    issuer: 'State Planning Commission, Govt. of Tamil Nadu',
+    name: 'Project-Based Learning',
+    issuer: 'TANII Hackathon 2025–2026, State Planning Commission, Govt. of Tamil Nadu',
   },
 ];
 
@@ -202,7 +202,6 @@ export const codeSnippet = [
     { t: 'plain', v: ' = {' },
   ],
   [
-    { t: 'plain', v: '  name: ' },
     { t: 'string', v: '"Venkatesh Kumar M"' },
     { t: 'plain', v: ',' },
   ],
@@ -222,8 +221,8 @@ export const codeSnippet = [
     { t: 'plain', v: ', ' },
     { t: 'string', v: '"JavaScript"' },
     { t: 'plain', v: ', ' },
-    { t: 'string', v: '"Node.js"' },
-    { t: 'plain', v: ', ' },
+
+
     { t: 'string', v: '"Python"' },
     { t: 'plain', v: '],' },
   ],
@@ -234,18 +233,7 @@ export const codeSnippet = [
     { t: 'string', v: '"PostgreSQL"' },
     { t: 'plain', v: '],' },
   ],
-  [
-    { t: 'plain', v: '  tools: [' },
-    { t: 'string', v: '"Vite"' },
-    { t: 'plain', v: ', ' },
-    { t: 'string', v: '"Sanity CMS"' },
-    { t: 'plain', v: '],' },
-  ],
-  [
-    { t: 'plain', v: '  portfolio: ' },
-    { t: 'string', v: '"vk-portfolio-67.vercel.app"' },
-    { t: 'plain', v: ',' },
-  ],
+  
   [
     { t: 'plain', v: '  shipped: ' },
     { t: 'string', v: '"Fexkode + gasckk.org.in"' },
