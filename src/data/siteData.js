@@ -10,7 +10,7 @@ export const profile = {
   initials: 'VK',
   location: 'Tenkasi, Tamil Nadu, India',
   shortLocation: 'Tenkasi, Tamil Nadu',
-  email: 'venkateshk16@gmail.com',
+  email: 'venkadeshkumar67@gmail.com',
   phone: '+91 63795 80848',
   phoneHref: 'tel:+916379580848',
   resume: '/Venkatesh_Kumar_Resume.pdf',
@@ -190,7 +190,7 @@ export const socials = [
     icon: 'linkedin',
     href: 'https://linkedin.com/in/venkatesh-kumar-66a65a301',
   },
-  { label: 'Email', icon: 'mail', href: 'mailto:venkateshk16@gmail.com' },
+  { label: 'Email', icon: 'mail', href: 'mailto:venkadeshkumar67@gmail.com' },
 ];
 
 /** Snippet rendered inside the hero code card. */
